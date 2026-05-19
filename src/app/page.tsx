@@ -70,7 +70,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/pizza-with-ham-mushroom_1203-8914.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/pizza-with-ham-mushroom_1203-8914.jpg?_wi=1"
       imageAlt="Authentic wood-fired pizza"
       avatars={[
         {
@@ -139,7 +139,7 @@ export default function LandingPage() {
           description: "Traditional method for the best smoky crust.",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/raw-dough-pizza-with-ingredients-kitchen-counter_23-2147975149.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/raw-dough-pizza-with-ingredients-kitchen-counter_23-2147975149.jpg?_wi=1"
       imageAlt="Tommaso's kitchen heritage"
       mediaAnimation="slide-up"
     />
@@ -213,7 +213,7 @@ export default function LandingPage() {
           description: "Slow-fermented dough for light crusts.",
           bentoComponent: "reveal-icon",
           icon: Pizza,
-          imageSrc: "http://img.b2bpic.net/free-photo/pizza-with-ham-mushroom_1203-8914.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/pizza-with-ham-mushroom_1203-8914.jpg?_wi=2",
           imageAlt: "Rolled dough with tomato sauce",
         },
         {
@@ -221,7 +221,7 @@ export default function LandingPage() {
           description: "The perfect place to gather with loved ones.",
           bentoComponent: "reveal-icon",
           icon: Heart,
-          imageSrc: "http://img.b2bpic.net/free-photo/raw-dough-pizza-with-ingredients-kitchen-counter_23-2147975149.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/raw-dough-pizza-with-ingredients-kitchen-counter_23-2147975149.jpg?_wi=2",
           imageAlt: "Rolled dough with tomato sauce",
         },
       ]}
